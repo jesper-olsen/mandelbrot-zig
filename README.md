@@ -20,7 +20,7 @@ Single Thread/Multi-thread shows the number of seconds it takes to do a 5000x500
 | [Go](https://github.com/jesper-olsen/mandelbrot-go)            |             4.1 |          0.8 |  1.3 |               0.4   |
 | [Goose](https://github.com/jesper-olsen/mandelbrot-goose)      |             3.9 |          0.7 |      |                     |
 | [Java](https://github.com/jesper-olsen/mandelbrot-java)        |             3.9 |          0.8 |  1.4 |               0.5   |
-| [Lean](https://github.com/jesper-olsen/mandelbrot-lean)        |             4.0 |              |      |                     |
+| [Lean](https://github.com/jesper-olsen/mandelbrot-lean)        |             4.0 |          0.6 |      |                     |
 | [Lua](https://github.com/jesper-olsen/mandelbrot-lua)          |            33.2 |              |      |                     |
 | [Mojo](https://github.com/jesper-olsen/mandelbrot-mojo)        |             3.8 |          1.1 |  0.6 |               0.2   |
 | [Odin](https://github.com/jesper-olsen/mandelbrot-odin)        |             4.4 |              |      |                     |
